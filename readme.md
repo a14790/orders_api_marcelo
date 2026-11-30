@@ -9,7 +9,7 @@ uvicorn main:app --reload
 pip install alembic
 alembic init alembic
 
-
+x\x 
 # Configuracoes alembic
 
 No ficheiro alembic.int, alterar o caminho da base de dados (sqlaclchemy.url)
@@ -29,3 +29,8 @@ alembic revision --autogenerate -m "nome_migracao"
 # Executar a migração
 
 alembic upgrade head
+
+# dependencias
+
+# é uma funçao que RETORNA UMA VALOR QUE vai ser passsada como parametro
+# para outra funçao     
