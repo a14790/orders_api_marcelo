@@ -1,6 +1,12 @@
 from fastapi import FastAPI
-
+from passlib.context import CryptContext
+from dotenv import load_dotenv
+import os 
+from main import CryptContext
+load_dotenv()
 app = FastAPI()
+SECRET_KEY = os.getenv("SECRET_KEY")
+CryptContext = CryptContext(schemes=["bcrypt"],deprecated="auto")
 
 from auth_routes import auth_router
 from orders_routes import orders_router
