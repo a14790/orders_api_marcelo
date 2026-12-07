@@ -6,6 +6,11 @@ from main import CryptContext
 load_dotenv()
 app = FastAPI()
 SECRET_KEY = os.getenv("SECRET_KEY")
+ALGORITHM = os.getenv("ALGORITHM")
+(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", 30))
+
+
+
 CryptContext = CryptContext(schemes=["bcrypt"],deprecated="auto")
 
 from auth_routes import auth_router
